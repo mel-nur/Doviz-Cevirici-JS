@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Döviz Kuru Uygulaması</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="main">
+            <div class="header-wrapper">
+                <h3>DÖVİZ KURU ÇEVİRİCİ</h3>
+                <p>Anlık Kurlarla Hesapla</p>
+            </div>
+
+            <div class="content-wrapper">
+                <input type="number" name="num" id="amount" placeholder="Miktar">
+                
+                <div id="loading">Yükleniyor</div>
+
+                <div class="select-row">
+                    <select id="firstCurrencyOption"></select>
+                    <div class="arrow-btn">-></div>
+                    <select id="secondCurrencyOption"></select>
+                </div>
+
+                <input type="number" id="result" readonly placeholder="Sonuç">
+            
+                <div class="footer-wrapper">
+                    <button id="cevir-btn" class="resultButton">Çevir</button>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
